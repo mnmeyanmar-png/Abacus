@@ -1,0 +1,5 @@
+{
+  "name": "Abacus Lessons Admin Dashboard",
+  "description": "An admin dashboard to manage video lessons for the Abacus for Kids web app. Allows for creating, updating, and deleting YouTube video links and titles via a Supabase backend.",
+  "requestFramePermissions": []
+}
